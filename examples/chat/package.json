@@ -1,0 +1,12 @@
+{
+	"name": "@byoagnt/example-chat",
+	"private": true,
+	"type": "module",
+	"dependencies": {
+		"@byoagnt/client": "workspace:*",
+		"@byoagnt/host": "workspace:*",
+		"@earendil-works/pi-ai": "1.5.2",
+		"@earendil-works/pi-durable": "1.5.2",
+		"@earendil-works/pi-schema": "1.5.2"
+	}
+}

@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>byoagnt protocol example</title><script type="module" src="/client.js"></script></head>
+<body>
+<h1>byoagnt protocol example</h1>
+<p>Local synthetic diagnostic fixture. First prompt runs echo; second waits for Abort. No real model is called.</p>
+<p><label>Host secret <input id="secret" type="password" autocomplete="off"></label> <button id="connect" type="button">Connect</button> <button id="disconnect" type="button" data-action disabled>Disconnect</button></p>
+<p><label>Prompt <input id="prompt" value="Use the echo tool"></label> <button id="submit" type="button" data-action disabled>Submit</button></p>
+<p><button id="write" type="button" data-action disabled>Write passive note</button> <button id="abort" type="button" data-action disabled>Abort</button> <button id="detach" type="button" data-action disabled>Detach</button> <button id="attach" type="button" data-action disabled>Attach</button></p>
+<p><output id="status" aria-live="polite">Disconnected; enter the owner-provided secret to attach.</output></p>
+<details open><summary>Session state</summary><pre id="state"></pre></details>
+</body></html>

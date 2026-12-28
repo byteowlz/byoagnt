@@ -1,0 +1,11 @@
+{
+	"name": "@byoagnt/client",
+	"version": "0.0.0",
+	"private": true,
+	"license": "MIT",
+	"type": "module",
+	"description": "Framework-free client core for oqto.session-view v0. Zero runtime dependencies.",
+	"exports": {
+		".": "./src/index.ts"
+	}
+}

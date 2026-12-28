@@ -1,0 +1,15 @@
+{
+	"name": "@byoagnt/conformance",
+	"version": "0.0.0",
+	"private": true,
+	"license": "MIT",
+	"type": "module",
+	"description": "Runs the oqto.session-view v0 bundle against a client core and against a host.",
+	"exports": {
+		".": "./src/index.ts"
+	},
+	"dependencies": {
+		"@byoagnt/client": "workspace:*",
+		"ajv": "8.17.1"
+	}
+}

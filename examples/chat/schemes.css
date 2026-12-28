@@ -1,0 +1,184 @@
+/* Six byteowlz 2 schemes, copied unchanged from design-studio 1ded43d
+ * artifacts/oqto/agent-matrix-r3/schemes.generated.css (sha256 c2b46ca12e8a5e67),
+ * generated there from byteowlz-2-r2/data.generated.json. Roles first, then slots per scheme. */
+:root {
+	--accent: var(--base02);
+	--background: var(--base00);
+	--border: var(--base01);
+	--danger: var(--base08);
+	--foreground: var(--base05);
+	--info: var(--base0D);
+	--input: var(--base01);
+	--muted: var(--base02);
+	--muted-foreground: var(--base04);
+	--primary: var(--base0B);
+	--ring: var(--base0B);
+	--secondary: var(--base02);
+	--success: var(--base0B);
+	--surface: var(--base01);
+	--surface-sunken: var(--base11);
+	--warning: var(--base0A);
+}
+:root,
+:root[data-scheme="house-dark"] {
+	color-scheme: dark;
+	--base00: #000000;
+	--base01: #1c1c1e;
+	--base02: #2c2c2e;
+	--base03: #48484a;
+	--base04: #8e8e93;
+	--base05: #ffffff;
+	--base06: #f2f2f7;
+	--base07: #ffffff;
+	--base08: #ff453a;
+	--base09: #ffb340;
+	--base0A: #ffd60a;
+	--base0B: #32d74b;
+	--base0C: #0a84ff;
+	--base0D: #0a84ff;
+	--base0E: #bf5af2;
+	--base0F: #8e8e93;
+	--base10: #0a0a0a;
+	--base11: #141416;
+	--base12: #ff6961;
+	--base13: #ffc86b;
+	--base14: #5ce65f;
+	--base15: #4a9dff;
+	--base16: #4a9dff;
+	--base17: #d08bff;
+}
+:root[data-scheme="oqto-dark"] {
+	color-scheme: dark;
+	--base00: #222624;
+	--base01: #2d312f;
+	--base02: #3a3f41;
+	--base03: #6b7974;
+	--base04: #b2b9b5;
+	--base05: #b9bfc2;
+	--base06: #f2f5f3;
+	--base07: #f5f5f5;
+	--base08: #b94a48;
+	--base09: #c98a5a;
+	--base0A: #d4c275;
+	--base0B: #3ba77c;
+	--base0C: #3ba7a0;
+	--base0D: #5b8fc9;
+	--base0E: #a78bd0;
+	--base0F: #8a6f5a;
+	--base10: #161c1a;
+	--base11: #0f1412;
+	--base12: #d96b69;
+	--base13: #e6d488;
+	--base14: #5bc79a;
+	--base15: #5bc7c0;
+	--base16: #7bace0;
+	--base17: #c0a3e0;
+}
+:root[data-scheme="oqto-graphite"] {
+	color-scheme: dark;
+	--base00: #191d21;
+	--base01: #202429;
+	--base02: #2c3137;
+	--base03: #575b5f;
+	--base04: #aab2bb;
+	--base05: #e5e8eb;
+	--base06: #eaedf1;
+	--base07: #f7fafe;
+	--base08: #ed756e;
+	--base09: #ec9b6d;
+	--base0A: #eacd73;
+	--base0B: #f4a565;
+	--base0C: #74cccb;
+	--base0D: #7ab1ed;
+	--base0E: #bd99e7;
+	--base0F: #a3856e;
+	--base10: #0e1012;
+	--base11: #111315;
+	--base12: #ff867e;
+	--base13: #fddf85;
+	--base14: #ffbb7b;
+	--base15: #86dedd;
+	--base16: #8bc2ff;
+	--base17: #cfabf9;
+}
+:root[data-scheme="oqto-ivory"] {
+	color-scheme: light;
+	--base00: #eeebe4;
+	--base01: #e4e0d7;
+	--base02: #d8d4cb;
+	--base03: #95928b;
+	--base04: #535851;
+	--base05: #242723;
+	--base06: #191712;
+	--base07: #0c0b08;
+	--base08: #9e141e;
+	--base09: #af5a21;
+	--base0A: #8b721b;
+	--base0B: #8e431f;
+	--base0C: #0a7575;
+	--base0D: #1e65aa;
+	--base0E: #794da5;
+	--base0F: #70543e;
+	--base10: #e9e6de;
+	--base11: #d8d4cb;
+	--base12: #d14745;
+	--base13: #a08735;
+	--base14: #9f5531;
+	--base15: #2d8a8a;
+	--base16: #367ac1;
+	--base17: #8e62bc;
+}
+:root[data-scheme="oqto-paper"] {
+	color-scheme: light;
+	--base00: #f8f8f8;
+	--base01: #ececec;
+	--base02: #dedede;
+	--base03: #929292;
+	--base04: #606060;
+	--base05: #2a2a2a;
+	--base06: #171717;
+	--base07: #0b0b0b;
+	--base08: #b82e30;
+	--base09: #af5a21;
+	--base0A: #8b721b;
+	--base0B: #204ec3;
+	--base0C: #0a7575;
+	--base0D: #1e65aa;
+	--base0E: #794da5;
+	--base0F: #70543e;
+	--base10: #f1f1f1;
+	--base11: #e6e6e6;
+	--base12: #d14745;
+	--base13: #a08735;
+	--base14: #3364db;
+	--base15: #2d8a8a;
+	--base16: #367ac1;
+	--base17: #8e62bc;
+}
+:root[data-scheme="oqto-tide"] {
+	color-scheme: dark;
+	--base00: #0f161b;
+	--base01: #152028;
+	--base02: #222d36;
+	--base03: #505d66;
+	--base04: #97a5b0;
+	--base05: #cddbe6;
+	--base06: #e4eef6;
+	--base07: #f2fcff;
+	--base08: #ed756e;
+	--base09: #ec9b6d;
+	--base0A: #eacd73;
+	--base0B: #55d6c7;
+	--base0C: #74cccb;
+	--base0D: #7ab1ed;
+	--base0E: #bd99e7;
+	--base0F: #a3856e;
+	--base10: #0a1116;
+	--base11: #060c11;
+	--base12: #ff867e;
+	--base13: #fddf85;
+	--base14: #69e8d9;
+	--base15: #86dedd;
+	--base16: #8bc2ff;
+	--base17: #cfabf9;
+}

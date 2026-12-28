@@ -1,0 +1,6 @@
+{
+  "repository": "oqto",
+  "commit": "47711885f199d06a5b8d8e8b40c76a0298e5611e",
+  "path": "backend/crates/oqto-protocol/contracts/session-view/v0",
+  "manifest_sha256": "3d7aba03978addd9f45638d543f0a3b720f3996b072905a61782e2101dca557a"
+}

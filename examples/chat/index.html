@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en" data-scheme="house-dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>byoagnt chat example</title>
+<link rel="stylesheet" href="/schemes.css">
+<link rel="stylesheet" href="/styles.css">
+<script type="module" src="/app.js"></script>
+</head>
+<body>
+<div class="frame">
+	<header class="topbar">
+		<span class="mark">byoagnt</span>
+		<span class="persona"><span id="av" class="av" aria-hidden="true">D</span><span id="persona-name">Demo agent</span></span>
+		<span id="link" class="pill"><span class="dot" aria-hidden="true"></span><span id="link-text">Offline</span></span>
+		<span class="spacer"></span>
+		<label class="scheme"><span class="sr">Scheme</span><select id="scheme"></select></label>
+		<button id="disconnect" class="btn ghost" type="button" hidden>Disconnect</button>
+	</header>
+
+	<main class="main">
+		<section id="connect" class="connect" aria-labelledby="connect-title">
+			<h1 id="connect-title">Talk to a durable agent</h1>
+			<p class="lede" id="persona-note">Scripted demo model on your machine. Nothing leaves it.</p>
+			<form id="connect-form" class="secret">
+				<label class="field" for="secret">Host secret</label>
+				<div class="row">
+					<input id="secret" type="password" autocomplete="off" spellcheck="false" required>
+					<button class="btn primary" type="submit">Connect</button>
+				</div>
+				<p class="muted small">The value of <code>BYOAGNT_SECRET</code> you started the host with. Kept for this tab only, across reloads, until you disconnect.</p>
+				<p id="connect-error" class="error small" role="alert" hidden></p>
+			</form>
+			<dl class="facts">
+				<div><dt>Session</dt><dd class="mono" id="fact-session">ses_chat</dd></div>
+				<div><dt>Contract</dt><dd class="mono">oqto.session-view v0</dd></div>
+				<div><dt>Host</dt><dd class="mono">loopback only</dd></div>
+			</dl>
+		</section>
+
+		<section id="chat" class="chat" aria-label="Conversation" hidden>
+			<div id="scroll" class="scroll">
+				<ol id="transcript" class="transcript" aria-live="polite"></ol>
+				<div id="empty" class="empty">
+					<p>Nothing said yet. Try one of these:</p>
+					<div class="row wrap">
+						<button class="chip" type="button" data-try="echo hello">echo hello</button>
+						<button class="chip" type="button" data-try="count to 8">count to 8</button>
+						<button class="chip" type="button" data-try="wait">wait</button>
+					</div>
+				</div>
+			</div>
+			<form id="composer" class="composer">
+				<p id="send-error" class="error small" role="alert" hidden></p>
+				<textarea id="input" rows="2" placeholder="Message the agent" aria-label="Message"></textarea>
+				<div class="row">
+					<fieldset id="modes" class="seg" hidden>
+						<legend class="sr">While the agent works</legend>
+						<label><input type="radio" name="mode" value="steer"><span>Steer</span></label>
+						<label><input type="radio" name="mode" value="follow_up" checked><span>Follow-up</span></label>
+					</fieldset>
+					<span id="hint" class="muted small">Enter sends, Shift+Enter adds a line.</span>
+					<span class="spacer"></span>
+					<button id="note" class="btn ghost" type="button" title="Saved in the Session; the model does not see it">Save as note</button>
+					<button id="stop" class="btn danger" type="button" hidden>Stop</button>
+					<button id="send" class="btn primary" type="submit">Send</button>
+				</div>
+			</form>
+		</section>
+	</main>
+
+	<footer class="status mono">
+		<span id="st-session">ses_chat</span>
+		<span id="st-seq">seq 0</span>
+		<span id="st-entries">0 entries</span>
+		<span id="st-run">idle</span>
+		<span class="spacer"></span>
+		<span>Pi Durable 1.5.2</span>
+	</footer>
+</div>
+</body>
+</html>

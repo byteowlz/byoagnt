@@ -1,0 +1,36 @@
+{
+	"name": "byoagnt",
+	"private": true,
+	"type": "module",
+	"description": "Bring your own agent: a pluggable Pi Durable host kit, a framework-free client core and a conformance suite for the oqto.session-view contract.",
+	"version": "0.1.0",
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/byteowlz/byoagnt.git"
+	},
+	"exports": {
+		"./client": "./packages/client/src/index.ts",
+		"./host": "./packages/host/src/index.ts",
+		"./host/testing": "./packages/host/src/testing.ts"
+	},
+	"workspaces": [
+		"packages/*",
+		"examples/*"
+	],
+	"engines": {
+		"bun": ">=1.4.0"
+	},
+	"dependencies": {
+		"@earendil-works/chord": "1.5.2",
+		"@earendil-works/pi-ai": "1.5.2",
+		"@earendil-works/pi-durable": "1.5.2",
+		"@earendil-works/pi-schema": "1.5.2"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "2.6.7",
+		"@types/bun": "1.4.4",
+		"fake-indexeddb": "6.2.8",
+		"typescript": "5.9.3"
+	}
+}

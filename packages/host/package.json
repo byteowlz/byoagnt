@@ -1,0 +1,19 @@
+{
+	"name": "@byoagnt/host",
+	"version": "0.0.0",
+	"private": true,
+	"license": "MIT",
+	"type": "module",
+	"description": "Host kit: serves oqto.session-view v0 from a Pi Durable 1.5.2 harness.",
+	"exports": {
+		".": "./src/index.ts",
+		"./testing": "./src/testing.ts"
+	},
+	"dependencies": {
+		"@byoagnt/client": "workspace:*",
+		"@earendil-works/chord": "1.5.2",
+		"@earendil-works/pi-ai": "1.5.2",
+		"@earendil-works/pi-durable": "1.5.2",
+		"@earendil-works/pi-schema": "1.5.2"
+	}
+}
