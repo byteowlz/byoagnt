@@ -70,3 +70,19 @@ Only transcript, request and receipt changes are written, not streamed text.
   cancelled: the local error carries `outcome_unknown: true` when its result was unsettled.
   Late attachment/receipt frames cannot reopen purged state. `purge()` also clears queued
   correlations and observations. Rendering an error or a request source grants nothing.
+
+## Page session
+
+`WebSession` adds the policy a web page wants on top of `SessionClient`: it reconnects with backoff, follows the
+host when another Session becomes active (`followMoves`, default on), and resolves `prompt()`, `followUp()`,
+`steer()`, `write()` and `abort()` with the request's first receipt. `subscribe()` delivers the page state:
+connection `status`, `working`, `transcript` and everything in the Session state.
+
+```ts
+const session = new WebSession({
+	session: "ses_main",
+	open: socketOpener("ws://127.0.0.1:8860/session", token),
+});
+session.subscribe((state) => render(state));
+await session.prompt("Hello");
+```

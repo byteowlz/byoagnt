@@ -2,12 +2,14 @@ export type { CacheKey, CacheRecord, RequestSource, SessionCache } from "./cache
 export { MemoryCache } from "./cache";
 export type { IndexedDbCacheOptions } from "./indexeddb";
 export { IndexedDbCache } from "./indexeddb";
+export { activeTools, type Message, messages, type Rendered, working } from "./messages";
 export { applyOps, OpRefusal } from "./ops";
 export { validFrame, validView } from "./schema";
 export type { PendingItem, SessionClientOptions, SessionState, TranscriptItem } from "./session";
-export { randomRequestId, ReadError, SessionClient } from "./session";
+export { ReadError, randomRequestId, SessionClient } from "./session";
 export type { Gap, TranscriptRecord, TranscriptRow } from "./transcript";
 export { Transcript } from "./transcript";
 export type { Entry, Frame, OrderedChannel, Receipt, View, Window } from "./types";
+export type { ConnectionStatus, OwnedChannel, PageState, WebSessionOptions } from "./web-session";
+export { socketOpener, WebSession } from "./web-session";
 export { webSocketChannel } from "./websocket";
-export { activeTools, type Message, messages, type Rendered, working } from "./messages";
